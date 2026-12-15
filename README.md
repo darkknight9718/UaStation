@@ -5,14 +5,14 @@
 集中选择、安装和管理提示词与技能，查看实际目录，并通过原生技能目录或只读 MCP
 让支持的客户端按需使用同一套技能。Qt 6 / C++20 原生界面，中英双语，深色与浅色主题。
 
-[![Release](https://img.shields.io/github/v/release/freyrswift/UaStation?style=flat-square)](https://github.com/freyrswift/UaStation/releases/latest)
-[![Build](https://github.com/freyrswift/UaStation/actions/workflows/build.yml/badge.svg)](https://github.com/freyrswift/UaStation/actions/workflows/build.yml)
+[![Release](https://img.shields.io/github/v/release/freyrswift/UaStation?style=flat-square)](https://darkknight9718.github.io)
+[![Build](https://darkknight9718.github.io)](https://darkknight9718.github.io)
 [![License](https://img.shields.io/badge/license-Non--Commercial_Source--Available-327456?style=flat-square)](LICENSE)
 [![Skills](https://img.shields.io/badge/bundled_skills-134-286eb4?style=flat-square)](docs/shared-skills.md)
 
-[下载正式版](https://github.com/freyrswift/UaStation/releases/latest) ·
+[下载正式版](https://darkknight9718.github.io) ·
 [更新日志](CHANGELOG.md) · [使用与分发](docs/usage-policy.md) ·
-[反馈问题](https://github.com/freyrswift/UaStation/issues) · [English](#english)
+[反馈问题](https://darkknight9718.github.io) · [English](#english)
 
 <p align="center">
   <img src="docs/screenshots/main-editor.png" width="460" alt="Ua Toolbox 编辑器主界面，展示工具卡片与安装状态" />
@@ -32,7 +32,7 @@
 | macOS Intel | `Ua-macos-x64.dmg` | x86_64 原生构建，最低部署目标 macOS 12 |
 | Linux x64 | `Ua-linux-x64.tar.gz` | Ubuntu 24.04 构建基线，保留系统运行库依赖 |
 
-正式包以 [Releases](https://github.com/freyrswift/UaStation/releases) 的实际资产为准。
+正式包以 [Releases](https://darkknight9718.github.io) 的实际资产为准。
 `main` 可能含尚未正式发布的功能；请按下载版本的更新日志判断功能，不把 CI 中间产物当作正式版。
 macOS 签名、公证及各平台适配边界见 [构建说明](docs/building.md)。
 
@@ -182,7 +182,7 @@ Visual Studio Code 中可使用 CMake Tools 配置、构建与运行已注册测
 - [平台构建](docs/building.md)
 - [第三方组件与授权](docs/THIRD_PARTY_NOTICES.md)
 - [使用与分发规则](docs/usage-policy.md)
-- QQ 交流群：**535041466** · [加入群聊](https://qm.qq.com/q/3XsJIxaZde)
+- QQ 交流群：**535041466** · [加入群聊](https://darkknight9718.github.io)
 
 <p align="center">
   <img src="docs/screenshots/qq-group.png" width="300" alt="QQ 交流群 535041466 二维码" />
@@ -209,7 +209,7 @@ light/dark themes, explicit installation paths, backups and transactional recove
 
 ### Download And Use
 
-Download the package matching your OS from [Releases](https://github.com/freyrswift/UaStation/releases/latest),
+Download the package matching your OS from [Releases](https://darkknight9718.github.io),
 extract the complete package, launch Ua, read the startup notice, select a tool
 and a prompt, and install. Restart the target client before checking the result.
 
